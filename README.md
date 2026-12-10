@@ -21,6 +21,6 @@ Then in the **CRM's** Netlify site, set `REBATES_SITE_ORIGINS` to this site's ad
 
 ## Before going live
 - Privacy Policy is at `/privacy` — put your contact email in place of `info@ausenergyrebates.com.au`
-- Disclaimer and Terms links are still `#`
+- Disclaimer at `/disclaimer`, Terms at `/terms`
 - Only keep "Join 500,000+ Australians…" if it's true
 - Optional: add the Meta Pixel — the page already fires `Lead` and step events if `fbq` is present
