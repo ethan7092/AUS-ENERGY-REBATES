@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claim the Government Solar Rebate before it's gone | AUS Energy Rebates</title>
+<meta name="description" content="Complete our 30 second form to see if your home qualifies for government solar and battery rebates.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0E2A47">
+<link rel="icon" type="image/svg+xml" href="/img/icon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{ --navy:#0E2A47; --navy2:#163A5F; --gold:#F4A700; --gold2:#FFBE2E; --amber:#B86E00; --ink:#2D3E52; --line:#4A6B8F; --soft:#C9D4E0; }
+  *{ box-sizing:border-box; }
+  [hidden]{ display:none !important; }
+  body{ margin:0; background:#fff; color:var(--navy); font-family:"Outfit",system-ui,sans-serif; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--navy); } a:hover{ color:var(--amber); }
+  .banner{ background:var(--gold); color:var(--navy); text-align:center; padding:10px 16px; font-size:15px; font-weight:700; }
+  .banner svg{ vertical-align:-2px; margin-right:6px; }
+  main{ max-width:880px; margin:0 auto; padding:36px 20px 40px; display:flex; flex-direction:column; gap:26px; }
+  .logo img{ display:block; height:52px; width:auto; }
+  .tag{ align-self:flex-start; background:var(--navy); color:var(--gold); font-size:14px; font-weight:700; letter-spacing:2px; text-transform:uppercase; padding:8px 14px; }
+  h1{ margin:0; font-family:"Archivo",system-ui,sans-serif; font-size:clamp(36px,6.4vw,70px); font-weight:800; line-height:1.02; letter-spacing:-2px; }
+  h1 span{ color:var(--amber); }
+  .lede{ margin:0; font-size:20px; line-height:1.5; color:var(--ink); }
+  .hero{ display:flex; flex-direction:column; gap:16px; }
+  .card{ background:var(--navy); color:#fff; padding:clamp(22px,5vw,48px); box-shadow:0 24px 60px rgba(14,42,71,.28); display:flex; flex-direction:column; gap:20px; }
+  .card__top{ display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; font-size:15px; font-weight:700; }
+  .card__top span:last-child{ font-weight:500; color:var(--soft); font-size:14px; }
+  .bar{ height:6px; background:#2A4566; }
+  .bar > i{ display:block; height:6px; background:var(--gold); width:0; transition:width .3s; }
+  .step{ display:flex; flex-direction:column; gap:14px; }
+  h2{ margin:0; font-family:"Archivo",system-ui,sans-serif; font-size:clamp(24px,3.4vw,30px); font-weight:800; line-height:1.15; letter-spacing:-.5px; }
+  h2.big{ font-size:clamp(30px,4.4vw,42px); line-height:1.1; }
+  .hint{ font-size:15px; color:var(--soft); }
+  .opts{ display:grid; grid-template-columns:minmax(0,1fr); gap:12px; }
+  .opts--2{ grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .opt{ display:flex; justify-content:space-between; align-items:center; gap:8px; width:100%; min-height:60px; padding:0 18px; background:var(--gold); color:var(--navy); border:0; font-family:"Archivo",system-ui,sans-serif; font-size:18px; font-weight:700; text-align:left; cursor:pointer; transition:background .15s, transform .15s; }
+  .opt:hover{ background:var(--gold2); transform:translateY(-1px); }
+  .opt:focus-visible, .cta:focus-visible, .back:focus-visible{ outline:3px solid #fff; outline-offset:3px; }
+  .fld{ width:100%; min-height:60px; padding:0 18px; background:var(--navy2); border:1px solid var(--line); color:#fff; font-family:inherit; font-size:18px; }
+  .fld::placeholder{ color:#9FB0C3; }
+  .fld:focus{ outline:3px solid var(--gold); outline-offset:1px; }
+  .cta{ min-height:64px; background:var(--gold); color:var(--navy); border:0; font-family:"Archivo",system-ui,sans-serif; font-size:21px; font-weight:800; cursor:pointer; }
+  .cta:hover{ background:var(--gold2); }
+  .cta[disabled]{ opacity:.7; cursor:wait; }
+  .back{ align-self:flex-start; min-height:44px; background:none; border:0; padding:0; color:var(--soft); font-family:inherit; font-size:15px; font-weight:600; cursor:pointer; }
+  .back:hover{ color:#fff; }
+  .err{ margin:0; padding:12px 14px; background:#FFE3E0; color:#8A1C12; font-size:15px; font-weight:600; }
+  .ticks{ display:flex; flex-wrap:wrap; gap:8px 24px; font-family:"Archivo",system-ui,sans-serif; font-size:20px; font-weight:700; }
+  .ticks span{ display:flex; align-items:center; gap:6px; }
+  .join{ margin:0; text-align:center; font-size:18px; color:#DCE4ED; }
+  .join b{ color:#fff; }
+  .fine{ margin:0; text-align:center; font-size:12px; line-height:1.6; color:#9FB0C3; }
+  .fine a{ color:var(--soft); }
+  .body{ margin:0; font-size:18px; line-height:1.55; color:#DCE4ED; }
+  .hp{ position:absolute; left:-9999px; width:1px; height:1px; overflow:hidden; }
+  .disclaimer{ margin:64px auto 26px; max-width:640px; padding:0 20px; text-align:center; font-size:12px; line-height:1.7; color:#8B95A3; }
+  footer{ border-top:1px solid #E3E7EC; padding:20px; display:flex; flex-wrap:wrap; justify-content:center; gap:8px 24px; font-size:13px; color:#6B7684; }
+  footer a{ color:#6B7684; }
+  @media (max-width:420px){ .opt{ font-size:16px; padding:0 12px; } }
+</style>
+</head>
+<body>
+<div class="banner" role="status">
+  <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#0E2A47" stroke-width="2.5" stroke-linecap="round"><circle cx="12" cy="13" r="8"/><polyline points="12 9 12 13 15 15"/><line x1="9" y1="2" x2="15" y2="2"/></svg><span id="days">22 days</span> until the federal solar rebate steps down.
+</div>
+<main>
+  <a class="logo" href="/" aria-label="AUS Energy Rebates home"><img src="/img/logo.svg" alt="AUS Energy Rebates" width="198" height="52"></a>
+  <div class="hero">
+    <span class="tag">Lock in the rebate</span>
+    <h1>Claim the Government Solar Rebate <span>before it's gone</span></h1>
+    <p class="lede">Complete this 30 sec form below to qualify.</p>
+  </div>
+
+  <section class="card" aria-label="Eligibility checker" id="card">
+    <div class="card__top" id="top"><span>Free to check. Takes 30 seconds.</span><span id="stepNo"></span></div>
+    <div class="bar" aria-hidden="true"><i id="bar"></i></div>
+
+    <!-- question steps -->
+    <div class="step" id="q" aria-live="polite">
+      <h2 id="qTitle"></h2>
+      <span class="hint">Please select one:</span>
+      <div class="opts" id="qOpts"></div>
+      <button type="button" class="back" id="qBack" hidden>← Back</button>
+    </div>
+
+    <!-- renter -->
+    <div class="step" id="renter" hidden>
+      <h2>Thanks for checking</h2>
+      <p class="body">Solar and battery rebates usually need the property owner to approve the installation. If you can, share this page with your landlord so they can check their eligibility.</p>
+      <button type="button" class="back" data-back>← I picked the wrong answer</button>
+    </div>
+
+    <!-- postcode -->
+    <form class="step" id="pc" novalidate hidden>
+      <h2>What's your postcode?</h2>
+      <span class="hint">We use this to check the rebates available in your area.</span>
+      <input class="fld" id="postcode" type="text" inputmode="numeric" maxlength="4" autocomplete="postal-code" placeholder="Postcode" aria-label="Postcode">
+      <p class="err" role="alert" hidden></p>
+      <button class="cta" type="submit">Continue</button>
+      <button type="button" class="back" data-back>← Back</button>
+    </form>
+
+    <!-- contact -->
+    <form class="step" id="contact" novalidate hidden>
+      <div class="ticks">
+        <span><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#3DDC84" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 12 10 18 20 6"/></svg>No cost</span>
+        <span><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#3DDC84" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 12 10 18 20 6"/></svg>No obligation</span>
+      </div>
+      <h2 class="big">Your result is ready.<br>Who's it for?</h2>
+      <span class="hint">Please enter your details:</span>
+      <input class="fld" id="first" type="text" autocomplete="given-name" placeholder="First name" aria-label="First name">
+      <input class="fld" id="last" type="text" autocomplete="family-name" placeholder="Last name" aria-label="Last name">
+      <input class="fld" id="mobile" type="tel" inputmode="tel" autocomplete="tel" placeholder="Mobile number (04xx xxx xxx)" aria-label="Mobile number">
+      <input class="fld" id="email" type="email" autocomplete="email" placeholder="Email address" aria-label="Email address">
+      <div class="hp" aria-hidden="true"><label>Website <input id="website" type="text" tabindex="-1" autocomplete="off"></label></div>
+      <p class="err" role="alert" hidden></p>
+      <button class="cta" type="submit">Continue</button>
+      <p class="join">Join <b>500,000+</b> Australians who've checked their eligibility</p>
+      <p class="fine">By continuing you agree that AUS Energy Rebates and its partner installers may contact you by phone, SMS or email about solar and battery options, and you accept our <a href="#">Privacy Policy</a>.</p>
+      <button type="button" class="back" data-back>← Back</button>
+    </form>
+
+    <!-- done -->
+    <div class="step" id="done" hidden tabindex="-1">
+      <h2 class="big">Thanks <span id="doneName"></span>, you're locked in! <span style="color:var(--gold)">✓</span></h2>
+      <p class="body">We've got your details. A local solar specialist will be in touch shortly to talk through the rebates your home could get and give you a free, no-obligation quote.</p>
+      <p class="hint">Keep your phone handy. The call may come from a number you don't recognise.</p>
+    </div>
+  </section>
+</main>
+<p class="disclaimer">AUS Energy Rebates is not a government agency and is not affiliated with the Australian Government. Rebates, incentives, finance and savings depend on eligibility, location, system requirements, installer approval and availability, and may change. Submitting this form does not guarantee approval, rebate access, installation, finance or savings.</p>
+<footer>
+  <span>© <span id="yr">2026</span> AUS Energy Rebates · ABN [YOUR ABN]</span>
+  <a href="#">Privacy Policy</a><a href="#">Disclaimer</a><a href="#">Terms of Use</a>
+</footer>
+
+<script>
+(function () {
+  /* where leads go: the CRM */
+  var LEAD_URL = "https://thomas-group-crm.netlify.app/api/rebate-lead";
+
+  /* countdown to 1 January (the yearly solar rebate step-down) */
+  var now = new Date(), next = new Date(now.getFullYear() + 1, 0, 1);
+  var days = Math.max(1, Math.ceil((next - now) / 864e5));
+  document.getElementById("days").textContent = days === 1 ? "1 day" : days + " days";
+  document.getElementById("yr").textContent = now.getFullYear();
+
+  /* ad tracking from the link (utm_*, marketing_*, fbclid), kept for the visit */
+  var utm = {};
+  try { utm = JSON.parse(sessionStorage.getItem("aer_utm") || "{}"); } catch (e) {}
+  new URLSearchParams(location.search).forEach(function (v, k) { if (/^(utm_[a-z]+|marketing_[a-z]+|fbclid|gclid|ad|adset|campaign)$/.test(k)) utm[k] = v; });
+  try { sessionStorage.setItem("aer_utm", JSON.stringify(utm)); } catch (e) {}
+
+  var QUARTERLY = ["$0 – $150", "$150 – $300", "$300 – $450", "$450 – $600", "$600 – $750", "$750 – $900", "$900 – $1,000", "$1,000+"];
+  var MONTHLY = ["$0 – $50", "$50 – $100", "$100 – $150", "$150 – $200", "$200 – $250", "$250 – $300", "$300 – $350", "$350+"];
+  var STEPS = [
+    { key: "bill_frequency", q: "How do you pay your power bill?", opts: ["Monthly", "Quarterly"] },
+    { key: "bill_amount", q: "What is your average power bill?", opts: function () { return answers.bill_frequency === "Monthly" ? MONTHLY : QUARTERLY; } },
+    { key: "homeowner", q: "Are you a homeowner?", opts: ["Yes", "No"] },
+    { key: "current_solar", q: "Do you currently have a solar system installed?", opts: ["No, I do not have solar", "Yes, I have solar and want to upgrade", "Yes, I have solar and want to add a battery"] },
+    { key: "shading", q: "Do you have any shading issues over the roof?", opts: ["No shading issues", "Minor shading issues", "Major shading issues", "Not sure"] },
+    { key: "power_usage", q: "When do you use most of your power?", opts: ["Mostly daytime", "Mostly nighttime", "A mixture of both"] }
+  ];
+  var TOTAL = STEPS.length + 2;          /* + postcode + contact */
+  var answers = {}, step = 0, started = Date.now();
+  var $ = function (id) { return document.getElementById(id); };
+  var arrow = '<svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#0E2A47" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 5 16 12 9 19"/></svg>';
+
+  function show(id) {
+    ["q", "renter", "pc", "contact", "done"].forEach(function (s) { $(s).hidden = s !== id; });
+    var live = id !== "renter" && id !== "done";
+    $("stepNo").textContent = live ? "Step " + (step + 1) + " of " + TOTAL : "";
+    $("bar").style.width = Math.round(((id === "done" ? TOTAL + 1 : step + 1) / (TOTAL + 1)) * 100) + "%";
+  }
+  function paint() {
+    if (step < STEPS.length) {
+      var s = STEPS[step], opts = typeof s.opts === "function" ? s.opts() : s.opts;
+      $("qTitle").textContent = s.q;
+      var box = $("qOpts");
+      box.className = "opts" + (opts.length > 4 ? " opts--2" : "");
+      box.innerHTML = "";
+      opts.forEach(function (o) {
+        var b = document.createElement("button");
+        b.type = "button"; b.className = "opt";
+        b.innerHTML = "<span></span>" + arrow; b.firstChild.textContent = o;
+        b.addEventListener("click", function () { pick(s.key, o); });
+        box.appendChild(b);
+      });
+      $("qBack").hidden = step === 0;
+      show("q");
+    } else if (step === STEPS.length) { show("pc"); $("postcode").focus(); }
+    else { show("contact"); }
+  }
+  function pick(key, val) {
+    answers[key] = val;
+    if (key === "homeowner" && val === "No") return show("renter");
+    step++; paint();
+    try { if (window.fbq) fbq("trackCustom", "AER_Step", { step: step }); } catch (e) {}
+  }
+  function back() {
+    if (!$("renter").hidden) return paint();
+    step = Math.max(0, step - 1); paint();
+  }
+  $("qBack").addEventListener("click", back);
+  Array.prototype.forEach.call(document.querySelectorAll("[data-back]"), function (b) { b.addEventListener("click", back); });
+
+  function err(form, msg) { var e = form.querySelector(".err"); e.textContent = msg || ""; e.hidden = !msg; }
+  $("postcode").addEventListener("input", function (e) { e.target.value = e.target.value.replace(/\D/g, "").slice(0, 4); });
+  $("pc").addEventListener("submit", function (e) {
+    e.preventDefault();
+    if (!/^\d{4}$/.test($("postcode").value)) return err(e.target, "Please enter your 4-digit postcode.");
+    err(e.target); step = STEPS.length + 1; paint(); $("first").focus();
+  });
+
+  $("contact").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var f = e.target, first = $("first").value.trim(), last = $("last").value.trim(), email = $("email").value.trim();
+    var mob = $("mobile").value.replace(/\D/g, "").replace(/^61/, "0");
+    if (!first) return err(f, "Please enter your first name.");
+    if (!last) return err(f, "Please enter your last name.");
+    if (!/^04\d{8}$/.test(mob)) return err(f, "Please enter a valid Australian mobile (04xx xxx xxx).");
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return err(f, "Please enter a valid email address.");
+    err(f);
+    var btn = f.querySelector(".cta"); btn.disabled = true; btn.textContent = "Checking…";
+    var payload = Object.assign({}, answers, {
+      postcode: $("postcode").value, first_name: first, last_name: last, mobile: mob, email: email,
+      website: $("website").value, elapsed_ms: Date.now() - started, utm: utm, page_url: location.href.slice(0, 500)
+    });
+    fetch(LEAD_URL, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(payload) })
+      .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { if (!r.ok) throw new Error(j.error || "Something went wrong. Please try again."); return j; }); })
+      .then(function () {
+        $("doneName").textContent = first;
+        show("done"); $("done").focus();
+        try { if (window.fbq) fbq("track", "Lead"); } catch (e) {}
+      })
+      .catch(function (x) { err(f, x.message); btn.disabled = false; btn.textContent = "Continue"; });
+  });
+
+  paint();
+})();
+</script>
+</body>
+</html>
