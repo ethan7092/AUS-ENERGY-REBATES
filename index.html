@@ -224,6 +224,13 @@ src="https://www.facebook.com/tr?id=4608619032787929&ev=PageView&noscript=1"
     } else if (step === STEPS.length) { show("pc"); $("postcode").focus(); }
     else { show("contact"); }
   }
+  /* a qualified lead: average bill of $600+ a quarter, or $200+ a month */
+  var GOOD_QUARTERLY = ["$600 – $750", "$750 – $900", "$900 – $1,000", "$1,000+"];
+  var GOOD_MONTHLY = ["$200 – $250", "$250 – $300", "$300 – $350", "$350+"];
+  function qualified() {
+    var list = answers.bill_frequency === "Monthly" ? GOOD_MONTHLY : GOOD_QUARTERLY;
+    return answers.homeowner === "Yes" && list.indexOf(answers.bill_amount) !== -1;
+  }
   function pick(key, val) {
     answers[key] = val;
     if (key === "homeowner" && val === "No") return show("renter");
@@ -264,7 +271,8 @@ src="https://www.facebook.com/tr?id=4608619032787929&ev=PageView&noscript=1"
       .then(function () {
         $("doneName").textContent = first;
         show("done"); $("done").focus();
-        try { if (window.fbq) fbq("track", "Lead"); } catch (e) {}
+        /* Meta only learns from good leads: $600+ a quarter (or $200+ a month). Everyone else is a separate event. */
+        try { if (window.fbq) { if (qualified()) fbq("track", "Lead", { bill: answers.bill_amount, frequency: answers.bill_frequency }); else fbq("trackCustom", "LeadLowBill", { bill: answers.bill_amount, frequency: answers.bill_frequency }); } } catch (e) {}
       })
       .catch(function (x) { err(f, x.message); btn.disabled = false; btn.textContent = "Continue"; });
   });
