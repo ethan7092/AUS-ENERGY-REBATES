@@ -19,21 +19,22 @@
   :root{ --navy:#0E2A47; --navy2:#163A5F; --gold:#F4A700; --gold2:#FFBE2E; --amber:#B86E00; --ink:#2D3E52; --line:#4A6B8F; --soft:#C9D4E0; }
   *{ box-sizing:border-box; }
   [hidden]{ display:none !important; }
-  body{ margin:0; background:#fff; color:var(--navy); font-family:"Outfit",system-ui,sans-serif; -webkit-font-smoothing:antialiased; }
+  body{ margin:0; background:var(--navy); color:var(--navy); position:relative; font-family:"Outfit",system-ui,sans-serif; -webkit-font-smoothing:antialiased; }
   a{ color:var(--navy); } a:hover{ color:var(--amber); }
   .banner{ background:var(--gold); color:var(--navy); text-align:center; padding:10px 16px; font-size:15px; font-weight:700; }
   .banner svg{ vertical-align:-2px; margin-right:6px; }
-  .photo{ background:linear-gradient(180deg, rgba(14,42,71,.82) 0%, rgba(14,42,71,.62) 55%, rgba(14,42,71,.86) 100%), url(/img/hero.jpg) center 62% / cover no-repeat; color:#fff; padding:36px 20px 170px; }
+  /* the photo behind the whole page (a fixed layer, so it also works on iPhone) */
+  body::before{ content:""; position:fixed; inset:0; z-index:-1; background:linear-gradient(180deg, rgba(14,42,71,.80) 0%, rgba(14,42,71,.62) 40%, rgba(14,42,71,.82) 100%), url(/img/hero.jpg) center 62% / cover no-repeat; }
+  @media (max-width:640px){ body::before{ background-image:linear-gradient(180deg, rgba(14,42,71,.82) 0%, rgba(14,42,71,.64) 40%, rgba(14,42,71,.84) 100%), url(/img/hero-phone.jpg); background-position:center 40%; } }
+  .photo{ color:#fff; padding:36px 20px 26px; }
   .photo__wrap{ max-width:880px; margin:0 auto; display:flex; flex-direction:column; gap:26px; }
-  main{ position:relative; max-width:920px; margin:-130px auto 0; padding:0 20px 40px; display:flex; flex-direction:column; gap:26px; }
-  @media (max-width:640px){ .photo{ background-image:linear-gradient(180deg, rgba(14,42,71,.84) 0%, rgba(14,42,71,.66) 55%, rgba(14,42,71,.88) 100%), url(/img/hero-phone.jpg); background-position:center 40%; padding-bottom:150px; } main{ margin-top:-110px; } }
-  .logo img{ display:block; height:52px; width:auto; }
+  main{ max-width:920px; margin:0 auto; padding:0 20px 40px; display:flex; flex-direction:column; gap:26px; }
   .tag{ align-self:flex-start; background:var(--gold); color:var(--navy); font-size:14px; font-weight:700; letter-spacing:2px; text-transform:uppercase; padding:8px 14px; }
   h1{ margin:0; font-family:"Archivo",system-ui,sans-serif; font-size:clamp(36px,6.4vw,70px); font-weight:800; line-height:1.02; letter-spacing:-2px; color:#fff; text-shadow:0 2px 18px rgba(0,0,0,.25); }
   h1 span{ color:var(--gold); }
   .lede{ margin:0; font-size:20px; line-height:1.5; color:#E6ECF2; }
   .hero{ display:flex; flex-direction:column; gap:16px; }
-  .card{ background:var(--navy); border-top:4px solid var(--gold); color:#fff; padding:clamp(22px,5vw,48px); box-shadow:0 24px 60px rgba(14,42,71,.28); display:flex; flex-direction:column; gap:20px; }
+  .card{ background:rgba(14,42,71,.94); border-top:4px solid var(--gold); -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px); color:#fff; padding:clamp(22px,5vw,48px); box-shadow:0 24px 60px rgba(14,42,71,.28); display:flex; flex-direction:column; gap:20px; }
   .card__top{ display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; font-size:15px; font-weight:700; }
   .card__top span:last-child{ font-weight:500; color:var(--soft); font-size:14px; }
   .bar{ height:6px; background:#2A4566; }
@@ -64,9 +65,9 @@
   .fine a{ color:var(--soft); }
   .body{ margin:0; font-size:18px; line-height:1.55; color:#DCE4ED; }
   .hp{ position:absolute; left:-9999px; width:1px; height:1px; overflow:hidden; }
-  .disclaimer{ margin:64px auto 26px; max-width:640px; padding:0 20px; text-align:center; font-size:12px; line-height:1.7; color:#8B95A3; }
-  footer{ border-top:1px solid #E3E7EC; padding:20px; display:flex; flex-wrap:wrap; justify-content:center; gap:8px 24px; font-size:13px; color:#6B7684; }
-  footer a{ color:#6B7684; }
+  .disclaimer{ margin:56px auto 26px; max-width:640px; padding:0 20px; text-align:center; font-size:12px; line-height:1.7; color:rgba(230,236,242,.72); }
+  footer{ border-top:1px solid rgba(255,255,255,.18); padding:20px; display:flex; flex-wrap:wrap; justify-content:center; gap:8px 24px; font-size:13px; color:#C9D4E0; background:rgba(14,42,71,.55); }
+  footer a{ color:#C9D4E0; } footer a:hover{ color:var(--gold); }
   @media (max-width:420px){ .opt{ font-size:16px; padding:0 12px; } }
 </style>
 </head>
