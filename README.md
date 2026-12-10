@@ -20,7 +20,7 @@ Then in the **CRM's** Netlify site, set `REBATES_SITE_ORIGINS` to this site's ad
 (e.g. `https://aus-energy-rebates.netlify.app`) so only this site can post leads.
 
 ## Before going live
-- Replace `[YOUR ABN]` in the footer
-- Add Privacy Policy, Disclaimer and Terms pages and link them (currently `#`)
+- Privacy Policy is at `/privacy` — put your contact email in place of `[YOUR EMAIL]`
+- Disclaimer and Terms links are still `#`
 - Only keep "Join 500,000+ Australians…" if it's true
 - Optional: add the Meta Pixel — the page already fires `Lead` and step events if `fbq` is present
