@@ -23,4 +23,4 @@ Then in the **CRM's** Netlify site, set `REBATES_SITE_ORIGINS` to this site's ad
 - Privacy Policy is at `/privacy` — put your contact email in place of `info@ausenergyrebates.com.au`
 - Disclaimer at `/disclaimer`, Terms at `/terms`
 - Only keep "Join 500,000+ Australians…" if it's true
-- Optional: add the Meta Pixel — the page already fires `Lead` and step events if `fbq` is present
+- Meta Pixel `4608619032787929` (dataset "AUS Energy Rebates Pixel"): PageView on every page, `AER_Step` per question, `Lead` when the form is accepted by the CRM
