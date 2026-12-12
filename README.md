@@ -23,4 +23,8 @@ Then in the **CRM's** Netlify site, set `REBATES_SITE_ORIGINS` to this site's ad
 - Privacy Policy is at `/privacy` — put your contact email in place of `info@ausenergyrebates.com.au`
 - Disclaimer at `/disclaimer`, Terms at `/terms`
 - Only keep "Join 500,000+ Australians…" if it's true
-- Meta Pixel `4608619032787929` (dataset "AUS Energy Rebates Pixel"): PageView on every page, `AER_Step` per question, `Lead` when the form is accepted by the CRM **and** the bill is $600+ a quarter / $200+ a month (homeowners); everyone else fires `LeadLowBill`
+- Meta Pixel `4608619032787929` (dataset "AUS Energy Rebates Pixel"): PageView on every page, `AER_Step` per question.
+  Once the CRM accepts a lead, the visitor is sent to one of two thank-you pages:
+  - `/thank-you` (`thank-you.html`): bill $450+ a quarter / $150+ a month (homeowners). Fires `Lead`, once, only straight after a real submit (not on refresh or a direct visit).
+  - `/thanks` (`thanks.html`): everyone else. PageView only, no `Lead`, so Meta doesn't optimise towards them.
+  Both pages look the same to the visitor. Every lead still goes to the CRM.

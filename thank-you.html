@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thank you | AUS Energy Rebates</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0E2A47">
+<link rel="icon" type="image/svg+xml" href="/img/icon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{ --navy:#0E2A47; --navy2:#163A5F; --gold:#F4A700; --gold2:#FFBE2E; --amber:#B86E00; --ink:#2D3E52; --line:#4A6B8F; --soft:#C9D4E0; }
+  *{ box-sizing:border-box; }
+  [hidden]{ display:none !important; }
+  body{ margin:0; background:var(--navy); color:var(--navy); position:relative; font-family:"Outfit",system-ui,sans-serif; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--navy); } a:hover{ color:var(--amber); }
+  .banner{ background:var(--gold); color:var(--navy); text-align:center; padding:10px 16px; font-size:15px; font-weight:700; }
+  .banner svg{ vertical-align:-2px; margin-right:6px; }
+  /* the photo behind the whole page (a fixed layer, so it also works on iPhone) */
+  body::before{ content:""; position:fixed; inset:0; z-index:-1; background:linear-gradient(180deg, rgba(14,42,71,.80) 0%, rgba(14,42,71,.62) 40%, rgba(14,42,71,.82) 100%), url(/img/hero.jpg) center 62% / cover no-repeat; }
+  @media (max-width:640px){ body::before{ background-image:linear-gradient(180deg, rgba(14,42,71,.82) 0%, rgba(14,42,71,.64) 40%, rgba(14,42,71,.84) 100%), url(/img/hero-phone.jpg); background-position:center 40%; } }
+  .photo{ color:#fff; padding:36px 20px 26px; }
+  .photo__wrap{ max-width:880px; margin:0 auto; display:flex; flex-direction:column; gap:26px; }
+  main{ max-width:920px; margin:0 auto; padding:0 20px 40px; display:flex; flex-direction:column; gap:26px; }
+  .tag{ align-self:flex-start; background:var(--gold); color:var(--navy); font-size:14px; font-weight:700; letter-spacing:2px; text-transform:uppercase; padding:8px 14px; }
+  h1{ margin:0; font-family:"Archivo",system-ui,sans-serif; font-size:clamp(36px,6.4vw,70px); font-weight:800; line-height:1.02; letter-spacing:-2px; color:#fff; text-shadow:0 2px 18px rgba(0,0,0,.25); }
+  h1 span{ color:var(--gold); }
+  .lede{ margin:0; font-size:20px; line-height:1.5; color:#E6ECF2; }
+  .hero{ display:flex; flex-direction:column; gap:16px; }
+  .card{ background:rgba(14,42,71,.94); border-top:4px solid var(--gold); -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px); color:#fff; padding:clamp(22px,5vw,48px); box-shadow:0 24px 60px rgba(14,42,71,.28); display:flex; flex-direction:column; gap:20px; }
+  .card__top{ display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; font-size:15px; font-weight:700; }
+  .card__top span:last-child{ font-weight:500; color:var(--soft); font-size:14px; }
+  .bar{ height:6px; background:#2A4566; }
+  .bar > i{ display:block; height:6px; background:var(--gold); width:0; transition:width .3s; }
+  .step{ display:flex; flex-direction:column; gap:14px; }
+  h2{ margin:0; font-family:"Archivo",system-ui,sans-serif; font-size:clamp(24px,3.4vw,30px); font-weight:800; line-height:1.15; letter-spacing:-.5px; }
+  h2.big{ font-size:clamp(30px,4.4vw,42px); line-height:1.1; }
+  .hint{ font-size:15px; color:var(--soft); }
+  .opts{ display:grid; grid-template-columns:minmax(0,1fr); gap:12px; }
+  .opts--2{ grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .opt{ display:flex; justify-content:space-between; align-items:center; gap:8px; width:100%; min-height:60px; padding:0 18px; background:var(--gold); color:var(--navy); border:0; font-family:"Archivo",system-ui,sans-serif; font-size:18px; font-weight:700; text-align:left; cursor:pointer; transition:background .15s, transform .15s; }
+  .opt:hover{ background:var(--gold2); transform:translateY(-1px); }
+  .opt:focus-visible, .cta:focus-visible, .back:focus-visible{ outline:3px solid #fff; outline-offset:3px; }
+  .fld{ width:100%; min-height:60px; padding:0 18px; background:var(--navy2); border:1px solid var(--line); color:#fff; font-family:inherit; font-size:18px; }
+  .fld::placeholder{ color:#9FB0C3; }
+  .fld:focus{ outline:3px solid var(--gold); outline-offset:1px; }
+  .cta{ min-height:64px; background:var(--gold); color:var(--navy); border:0; font-family:"Archivo",system-ui,sans-serif; font-size:21px; font-weight:800; cursor:pointer; }
+  .cta:hover{ background:var(--gold2); }
+  .cta[disabled]{ opacity:.7; cursor:wait; }
+  .back{ align-self:flex-start; min-height:44px; background:none; border:0; padding:0; color:var(--soft); font-family:inherit; font-size:15px; font-weight:600; cursor:pointer; }
+  .back:hover{ color:#fff; }
+  .err{ margin:0; padding:12px 14px; background:#FFE3E0; color:#8A1C12; font-size:15px; font-weight:600; }
+  .ticks{ display:flex; flex-wrap:wrap; gap:8px 24px; font-family:"Archivo",system-ui,sans-serif; font-size:20px; font-weight:700; }
+  .ticks span{ display:flex; align-items:center; gap:6px; }
+  .join{ margin:0; text-align:center; font-size:18px; color:#DCE4ED; }
+  .join b{ color:#fff; }
+  .fine{ margin:0; text-align:center; font-size:12px; line-height:1.6; color:#9FB0C3; }
+  .fine a{ color:var(--soft); }
+  .body{ margin:0; font-size:18px; line-height:1.55; color:#DCE4ED; }
+  .hp{ position:absolute; left:-9999px; width:1px; height:1px; overflow:hidden; }
+  .disclaimer{ margin:56px auto 26px; max-width:640px; padding:0 20px; text-align:center; font-size:12px; line-height:1.7; color:rgba(230,236,242,.72); }
+  footer{ border-top:1px solid rgba(255,255,255,.18); padding:20px; display:flex; flex-wrap:wrap; justify-content:center; gap:8px 24px; font-size:13px; color:#C9D4E0; background:rgba(14,42,71,.55); }
+  footer a{ color:#C9D4E0; } footer a:hover{ color:var(--gold); }
+  @media (max-width:420px){ .opt{ font-size:16px; padding:0 12px; } }
+</style>
+<!-- Qualified leads land here: fires the Meta Pixel Lead event (bill $150+/month or $450+/quarter, homeowner). -->
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '4608619032787929');
+fbq('track', 'PageView');
+try {
+  var aer = JSON.parse(sessionStorage.getItem("aer_lead") || "null");
+  if (aer && aer.q === 1 && Date.now() - aer.t < 600000) {
+    fbq('track', 'Lead', { bill: aer.bill, frequency: aer.freq }, { eventID: aer.id });
+  }
+  sessionStorage.removeItem("aer_lead");
+} catch (e) {}
+</script>
+<!-- End Meta Pixel Code -->
+</head>
+<body>
+<noscript><img height="1" width="1" style="display:none" alt=""
+src="https://www.facebook.com/tr?id=4608619032787929&ev=PageView&noscript=1"
+/></noscript>
+<div class="photo">
+  <div class="photo__wrap">
+    <a class="logo" href="/" aria-label="AUS Energy Rebates home"><img src="/img/logo-white.svg" alt="AUS Energy Rebates" width="198" height="52"></a>
+  </div>
+</div>
+<main>
+  <section class="card" aria-label="Thank you">
+    <div class="bar" aria-hidden="true"><i style="width:100%"></i></div>
+    <div class="step">
+      <h2 class="big">Thanks<span id="doneName"></span>, you're locked in! <span style="color:var(--gold)">✓</span></h2>
+      <p class="body">We've got your details. A local solar specialist will be in touch shortly to talk through the rebates your home could get and give you a free, no-obligation quote.</p>
+      <p class="hint">Keep your phone handy. The call may come from a number you don't recognise.</p>
+    </div>
+  </section>
+</main>
+<p class="disclaimer">AUS Energy Rebates is not a government agency and is not affiliated with the Australian Government. Rebates, incentives, finance and savings depend on eligibility, location, system requirements, installer approval and availability, and may change. Submitting this form does not guarantee approval, rebate access, installation, finance or savings.</p>
+<footer>
+  <span>© <span id="yr">2026</span> AUS Energy Rebates</span>
+  <a href="/privacy">Privacy Policy</a><a href="/disclaimer">Disclaimer</a><a href="/terms">Terms of Use</a>
+</footer>
+<script>
+(function () {
+  document.getElementById("yr").textContent = new Date().getFullYear();
+  try {
+    var n = sessionStorage.getItem("aer_name");
+    if (n) document.getElementById("doneName").textContent = " " + n;
+  } catch (e) {}
+})();
+</script>
+</body>
+</html>
