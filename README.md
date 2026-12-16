@@ -25,6 +25,6 @@ Then in the **CRM's** Netlify site, set `REBATES_SITE_ORIGINS` to this site's ad
 - Only keep "Join 500,000+ Australians…" if it's true
 - Meta Pixel `4608619032787929` (dataset "AUS Energy Rebates Pixel"): PageView on every page, `AER_Step` per question.
   Once the CRM accepts a lead, the visitor is sent to one of two thank-you pages:
-  - `/thank-you` (`thank-you.html`): bill $450+ a quarter / $150+ a month (homeowners). Fires `Lead`, once, only straight after a real submit (not on refresh or a direct visit).
+  - `/thank-you` (`thank-you.html`): bill $450+ a quarter (homeowners; the form only asks for the quarterly bill). Fires `Lead`, once, only straight after a real submit (not on refresh or a direct visit).
   - `/thanks` (`thanks.html`): everyone else. PageView only, no `Lead`, so Meta doesn't optimise towards them.
   Both pages look the same to the visitor. Every lead still goes to the CRM.
