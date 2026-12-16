@@ -185,17 +185,16 @@ src="https://www.facebook.com/tr?id=4608619032787929&ev=PageView&noscript=1"
   try { sessionStorage.setItem("aer_utm", JSON.stringify(utm)); } catch (e) {}
 
   var QUARTERLY = ["$0 – $150", "$150 – $300", "$300 – $450", "$450 – $600", "$600 – $750", "$750 – $900", "$900 – $1,000", "$1,000+"];
-  var MONTHLY = ["$0 – $50", "$50 – $100", "$100 – $150", "$150 – $200", "$200 – $250", "$250 – $300", "$300 – $350", "$350+"];
+  /* bills are asked quarterly only (bill_frequency is still sent to the CRM as "Quarterly") */
   var STEPS = [
-    { key: "bill_frequency", q: "How do you pay your power bill?", opts: ["Monthly", "Quarterly"] },
-    { key: "bill_amount", q: "What is your average power bill?", opts: function () { return answers.bill_frequency === "Monthly" ? MONTHLY : QUARTERLY; } },
+    { key: "bill_amount", q: "What is your average quarterly power bill?", opts: QUARTERLY },
     { key: "homeowner", q: "Are you a homeowner?", opts: ["Yes", "No"] },
     { key: "current_solar", q: "Do you currently have a solar system installed?", opts: ["No, I do not have solar", "Yes, I have solar and want to upgrade", "Yes, I have solar and want to add a battery"] },
     { key: "shading", q: "Do you have any shading issues over the roof?", opts: ["No shading issues", "Minor shading issues", "Major shading issues", "Not sure"] },
     { key: "power_usage", q: "When do you use most of your power?", opts: ["Mostly daytime", "Mostly nighttime", "A mixture of both"] }
   ];
   var TOTAL = STEPS.length + 2;          /* + postcode + contact */
-  var answers = {}, step = 0, started = Date.now();
+  var answers = { bill_frequency: "Quarterly" }, step = 0, started = Date.now();
   var $ = function (id) { return document.getElementById(id); };
   var arrow = '<svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#0E2A47" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 5 16 12 9 19"/></svg>';
 
@@ -224,13 +223,11 @@ src="https://www.facebook.com/tr?id=4608619032787929&ev=PageView&noscript=1"
     } else if (step === STEPS.length) { show("pc"); $("postcode").focus(); }
     else { show("contact"); }
   }
-  /* a qualified lead: average bill of $450+ a quarter, or $150+ a month (homeowners).
+  /* a qualified lead: average bill of $450+ a quarter (homeowners).
      Qualified leads go to /thank-you (fires the Meta Lead event); everyone else goes to /thanks (no Lead event). */
   var GOOD_QUARTERLY = ["$450 – $600", "$600 – $750", "$750 – $900", "$900 – $1,000", "$1,000+"];
-  var GOOD_MONTHLY = ["$150 – $200", "$200 – $250", "$250 – $300", "$300 – $350", "$350+"];
   function qualified() {
-    var list = answers.bill_frequency === "Monthly" ? GOOD_MONTHLY : GOOD_QUARTERLY;
-    return answers.homeowner === "Yes" && list.indexOf(answers.bill_amount) !== -1;
+    return answers.homeowner === "Yes" && GOOD_QUARTERLY.indexOf(answers.bill_amount) !== -1;
   }
   function pick(key, val) {
     answers[key] = val;
